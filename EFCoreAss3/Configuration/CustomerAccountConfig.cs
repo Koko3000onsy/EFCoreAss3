@@ -22,6 +22,8 @@ namespace EFCoreAss3.Configuration
             builder.HasOne(ca => ca.Account)
                    .WithMany(a => a.CustomerAccounts)
                    .HasForeignKey(ca => ca.AccountId);
+
+
         }
     }
 }
